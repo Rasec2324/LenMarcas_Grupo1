@@ -8,8 +8,9 @@
 - Información sobre la seguridad de la red
 - Nuevas maneras de protegerse ante ataques
 ## 3 Copias de seguridad
-**Responsable:**
-
+**Responsable:** Bryandel olivares
+- Conteo de las copias.
+- Almacenamiento de las copias.
 ## 4 Servidores
 **Responsable:** Nika jashiashvili
 - Información sobre los sistemas del servidor.
