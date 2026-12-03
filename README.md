@@ -1,11 +1,12 @@
-### LenMarcas_Grupo1
+# LenMarcas_Grupo1
 ## 1 Redes
 **Responsable:** Aarón De la Iglesia
 - Información sobre cambios en la red
 - Información sobre los puntos de acceso
 ## 2 Seguridad
-**Responsable:**
-
+**Responsable:** Cesar Arroyo Martin
+- Información sobre la seguridad de la red
+- Nuevas maneras de protegerse ante ataques
 ## 3 Copias de seguridad
 **Responsable:**
 
