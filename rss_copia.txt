@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de SECCION · bryandel -->
+<rss version="2.0">
+<channel>
+<title>El gran cambio</title>
+<link>https://Hotelcompania.com/feed</link>
+<description>refomas estructurales de la nube</description>
+<language>es</language>
+<item>
+<title>Copia hecha</title>
+<link>https:/Hotelcompania.com/seccion/1</link>
+<description>prevencion por perdida de datos,se ha hecho una copia de datos</description>
+<pubDate>Thu, 01  nov 2026 09:00:00 +0100</pubDate>
+</item>
+<item>
+<title>una copia que ha fallado</title>
+<link>https:/Hotelcompania.com/seccion/2</link>
+<description>fallo porque lo han hecho manuelmente</description>
+<pubDate>Thu, 03 nov 2026 09:00:00 +0100</pubDate>
+</item>
+<item>
+<title>un destino nuevo</title>
+<link>https://Hotelcompania.com/seccion/3</link>
+<description>cambio de servidor por absoleciencia programada</description>
+<pubDate>Thu, 08 Dec 2026 09:00:00 +0100</pubDate>
+</item>
+</channel>
+</rss>
