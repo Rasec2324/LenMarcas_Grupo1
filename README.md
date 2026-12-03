@@ -11,5 +11,6 @@
 **Responsable:**
 
 ## 4 Servidores
-**Responsable:** 
-- 
+**Responsable:** Nika jashiashvili
+- Información sobre los sistemas del servidor.
+- Como proteger los servidores.
