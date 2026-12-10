@@ -1,0 +1,5 @@
+Tuve que añadir la linea xmlns="http://www.w3.org/1999/xhtml" en la linea html
+Tuve que poner etiquetas de cierre en las dos filas de meta
+Tuve que añadir la etiqueta de cierre al final de img
+Tuve que cambiar el enlace de mi imagen por la ruta del archivo ya que si no daba error
+Y también quité el comentario ya que xml no lo acepta
