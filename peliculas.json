@@ -1,8 +1,0 @@
-{
-"videoteca": "videoteca Aarón",
-"peliculas": [
-{"id": "1", "titulo": "Gladiator", "anio": 2010, "genero": "Accion"},
-{"id": "2", "titulo": "Transformer", "anio": 2007, "genero": "Accion"},
-{"id": "3", "titulo": "Seven", "anio": 2005, "genero": "Accion"}
-]
-}
