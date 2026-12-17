@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de servidores · Nika Jashiashvili -->
+<rss version="2.0">
+ <channel>
+    <title>hotel compania · servidores</title>
+        <link>https://HotelCompania.com/servidores</link>
+        <description>Novedades de los servidores</description>
+        <language>es</language>
+    <item>
+        <title>¿Que es un servidor? 1</title>
+         <link>https://hotelcompania.com/servidores/1</link>
+        <description>Aqui explicamos que es un servidor</description>
+        <pubDate>Thu, 26 Nov 10:53:00 UGM 0010</pubDate>
+     </item>
+    <item>
+        <title>La tragedia de los servidores 2</title>
+         <link>https://hotelcompania.com/servidores/2</link>
+        <description>El fallo de los servidores y como lo solucionamos</description>
+        <pubDate>Thu, 28 Nov 10:53:00 UGM 0010</pubDate>
+     </item>
+     <item>
+        <title>Como funcionan los servidores despues del fallo</title>
+         <link>https://hotelcompania.com/servidores/3</link>
+        <description>En este caputilo hablaremso de si hay algun cambio en los servidores despues del fallo del otro dia</description>
+        <pubDate>Thu, 30 Nov 10:53:00 UGM 0010</pubDate>
+     </item>
+ </channel>
+</rss>
