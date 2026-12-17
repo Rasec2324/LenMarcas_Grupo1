@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simulacro RA1 Aarón -->
+<reserva>
+<num>2026-045</num>
+<nombre>Aarón</nombre>
+    <telefono>600236453</telefono>
+<mesa>4 personas</mesa>
+    <cantidad>4</cantidad>
+    <precio>15,50</precio>
+        <menuDelDia>2</menuDelDia>
+        <menuInfantil>2</menuInfantil> 
+</reserva>
