@@ -1,0 +1,9 @@
+{
+  'biblioteca': "Biblioteca del barrio",
+  // Lista de libros
+  "libros": [
+    { "titulo": "Marianela", "anio": 1878 },
+    { "titulo": "Niebla" "anio": 1914 },
+    { titulo: "El Quijote", "anio": 1605 },
+  ]
+}
